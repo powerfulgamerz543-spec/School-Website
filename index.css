@@ -1,0 +1,166 @@
+body {
+    transform: scale(0.25);
+    transform-origin: top left;
+    width: 400%;
+    height: 400%;
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #002147;
+    text-align: center;
+    font-size: 65px;  
+    background-color: lightgray;
+}
+
+.logo-picture {
+   display: block;
+   margin: 0 auto;
+   margin-top: 10px;  
+   border: #002147 solid 4px;
+   height: 550px;
+}
+
+.about-link {
+    position: absolute;
+    left: 365px;
+    top: 9px;
+    color: #1B365D;
+    font-size: 72px;
+    text-decoration: none;
+}
+
+.about-link:hover {
+    color: #A6192E;
+    text-decoration: underline;
+}
+
+.divider {
+    position: absolute;
+    top: 9px;
+    font-size: 72px;
+    color: #1B365D;
+    left: 335px;
+}
+
+.contact-link {
+    position: absolute;
+    left: 590px;
+    top: 9px;
+    color: #1B365D;
+    font-size: 72px;
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    color: #A6192E;
+    text-decoration: underline;
+}
+
+
+.divider-2 {
+    position: absolute;
+    top: 9px;
+    font-size: 72px;
+    color: #1B365D;
+    left: 560px;
+}   
+
+
+.admission-link {
+    position: absolute;
+    left: 10px;
+    top: 9px;
+    color: #1B365D;
+    font-size: 72px;
+    text-decoration: none;
+}
+
+.admission-link:hover {
+    color: #A6192E;
+    text-decoration: underline;
+}
+
+.teachers-link {
+    position: absolute;
+    left: 5550px;
+    top: 9px;
+    color: #1B365D;
+    font-size: 72px;
+    text-decoration: none;
+}
+
+.teachers-link:hover {
+    color: #A6192E;
+    text-decoration: underline;
+}
+
+.divider-4 {
+    position: absolute;
+    top: 9px;
+    font-size: 72px;
+    color: #1B365D;
+    left: 5820px;
+}   
+
+.gallery-link {
+    position: absolute;
+    left: 5855px;
+    top: 9px;
+    color: #1B365D;
+    font-size: 72px;
+    text-decoration: none;
+}
+
+.gallery-link:hover {
+    color: #A6192E;
+    text-decoration: underline;
+}
+
+.admission-button {
+    background-color: skyblue;
+    color: #1B365D;
+    font-size: 107px;
+    cursor: pointer;
+    border: 4px solid darkblue;
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+.admission-button:hover {
+    background-color: #A6192E;
+    color: white;
+    border-color: #A6192E;
+}
+
+.school-image {
+    height: 2000PX;
+    width: 100%;
+    border: 4px solid darkblue;
+}
+
+.students-image {
+    height: 1900px;
+    width: 1200px;
+    object-fit: cover;
+    border: 2px solid darkblue;
+    display: block;
+    margin-left: auto;
+    margin-top: -1220px;
+}
+
+.building-image {
+    object-fit: cover;
+    display: block;
+    margin-right: auto;
+    border: darkblue solid 2px;
+    height: 1900px;
+    width: 1200px;
+    margin-top: -1855px;
+}
+
+.p {
+    font-style: italic;
+    font-size: 90px;
+    color: #002147;
+}

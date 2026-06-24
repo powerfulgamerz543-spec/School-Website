@@ -1,0 +1,114 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.about-image {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+    object-position: top;
+}
+
+.home-link {
+    font-size: 17px;
+    position: absolute;
+    top: 0px;
+    left: 3px;
+    color: #1A331E;
+    text-decoration: none;
+}
+
+.home-link:hover {
+    color: green;
+    text-decoration: underline;
+}
+
+.divider {
+    font-size: 17px;
+    position: absolute;
+    top: 0px;
+    left: 48px;
+    color: #1A331E;
+}
+
+.contact-link {
+    font-size: 17px;
+    position: absolute;
+    top: 0px;
+    left: 55px;
+    color: #1A331E;
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    color: green;
+    text-decoration: underline;
+}
+
+.divider-2 {
+    font-size: 17px;
+    position: absolute;
+    top: 0px;
+    left: 112px;
+    color: #1A331E;
+}
+
+.addmission-link {
+    font-size: 17px;
+    position: absolute;
+    top: 0px;
+    left: 120px;
+    color: #1A331E;
+    text-decoration: none;
+}
+
+.addmission-link:hover {
+    color: green;
+    text-decoration: underline;
+}
+
+.divider-3 {
+    font-size: 17px;
+    position: absolute;
+    top: 0px;
+    left: 205px;
+    color: #1A331E;
+}
+
+.gallery-link {
+    font-size: 17px;
+    position: absolute;
+    top: 0px;
+    left: 213px;
+    color: #1A331E;
+    text-decoration: none;
+}
+
+.gallery-link:hover {
+    color: green;
+    text-decoration: underline;
+}
+
+.divider-4 {
+    font-size: 17px;
+    position: absolute;
+    top: 0px;
+    left: 268px;
+    color: #1A331E;
+}
+
+.teachers-link {
+    font-size: 17px;
+    position: absolute;
+    top: 0px;
+    left: 275px;
+    color: #1A331E;
+    text-decoration: none;
+}
+
+.teachers-link:hover {
+    color: green;
+    text-decoration: underline;
+}

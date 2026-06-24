@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    padding: 0;
+    zoom: 25%; /* Shrinks your text box and layout perfectly */
+}
+
+.addmission-img {
+    width: 100%;
+    height: 400vh; /* Forces the image to stretch all the way down to the bottom under 25% zoom */
+    object-fit: cover;
+    display: block;
+    object-position: top;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.addmission-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: black;
+    text-align: center;
+    padding: 900px;
+    height: 600px;
+    width: 400px;
+    background-color: gray;
+}
